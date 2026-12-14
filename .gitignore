@@ -1,0 +1,5 @@
+.DS_Store
+*.vpk
+build/
+host_build/
+host_data/

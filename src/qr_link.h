@@ -1,0 +1,40 @@
+// QR code of https://aniliberty.top/auth/otp/link-device, one row per number, most significant bit = leftmost module.
+// Made with macOS CoreImage (CIQRCodeGenerator, level M).
+#pragma once
+#include <cstdint>
+static constexpr int kQrSize = 33;
+static constexpr uint64_t kQr[kQrSize] = {
+    0x1fce53a7full,
+    0x104535841ull,
+    0x175953d5dull,
+    0x175406b5dull,
+    0x175271c5dull,
+    0x105d46341ull,
+    0x1fd55557full,
+    0x1c17a00ull,
+    0x17ccce77cull,
+    0x1591df26dull,
+    0xe47f8596ull,
+    0x179d09cull,
+    0x9ff51fbbull,
+    0x1a90ac9c3ull,
+    0x155939ceeull,
+    0xc8220cccull,
+    0xd78e95b1ull,
+    0x1d2e07e6dull,
+    0x1edc648b6ull,
+    0x152423d7full,
+    0x748c6bbbull,
+    0x180731e49ull,
+    0x15c3c6002ull,
+    0x13bf53b9full,
+    0x155a0a5f1ull,
+    0x191a515ull,
+    0x1fcbe9754ull,
+    0x1059bc31cull,
+    0x175633df8ull,
+    0x175f24891ull,
+    0x1755b1e68ull,
+    0x104be0854ull,
+    0x1fd4397a2ull,
+};
